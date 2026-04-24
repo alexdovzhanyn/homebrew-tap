@@ -1,8 +1,7 @@
 class Substrate < Formula
-  desc "A persistent local context layer for AI agents"
+  desc "Persistent local context layer for AI agents"
   homepage "https://github.com/alexdovzhanyn/substrate"
-  version "0.1.2"
-  license "NOASSERTION"
+  license "Apache-2.0"
 
   if Hardware::CPU.arm?
     url "https://github.com/alexdovzhanyn/substrate/releases/download/v0.1.2/substrate-v0.1.2-aarch64-apple-darwin.tar.gz"
